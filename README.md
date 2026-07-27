@@ -5,7 +5,7 @@ A Machine Learning-based web application that classifies emails as **Spam** or *
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit)
-![License](https://img.shields.io/badge/License-MIT-green)
+
 
 ---
 
@@ -199,22 +199,11 @@ git push origin feature-name
 
 ## 👨‍💻 Author
 
-**Kesari Nandan**
+**Keshari Nandan**
 
-📧 Email: your-email@example.com
-
-💼 LinkedIn: https://linkedin.com/in/your-profile
-
-💻 GitHub: https://github.com/your-username
 
 ---
 
-## ⭐ Support
 
-If you found this project useful, please consider giving it a ⭐ on GitHub.
 
----
 
-## 📄 License
-
-This project is licensed under the MIT License.
